@@ -1,0 +1,1 @@
+import{j as e,d as s}from"./index-Dq4L05uc.js";import{MesConges as r}from"./CongesCode-NA7iGacy.js";import"./conges-D1kUFGmt.js";function a(){return e.jsxs(e.Fragment,{children:[e.jsx(s,{titre:"Mes congés",description:"Demander des congés payés et suivre la réponse du gérant."}),e.jsx(r,{})]})}export{a as default};
